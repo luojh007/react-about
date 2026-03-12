@@ -28,6 +28,6 @@ app.use(devMiddleware)
 
 app.use(hotMiddleware)
 
-app.listen(port, () => {
-  console.log("成功启动：localhost:" + port)
+app.listen(port, '0.0.0.0', () => {
+  console.log("成功启动：0.0.0.0:" + port)
 })
